@@ -119,7 +119,7 @@ function Expenses() {
       <section className="page-content expenses-page">
         <div className="welcome-row">
           <div>
-            <p className="eyebrow">WORKNESH CAFE / FINANCIAL MANAGEMENT</p>
+            <p className="eyebrow">NOVA CAFE / FINANCIAL MANAGEMENT</p>
             <h1>Expense Management <span>✦</span></h1>
             <p className="welcome-subtitle">
               Record, track and manage your café expenses.
@@ -248,7 +248,7 @@ function Expenses() {
         </section>
 
         <footer className="dashboard-footer">
-          <span>© 2026 WORKNESH CAFE Management System</span>
+          <span>© 2026 NOVA CAFE Management System</span>
           <span>Crafted with care <span className="heart">♥</span></span>
         </footer>
 
@@ -262,7 +262,7 @@ function Expenses() {
           <div className="product-modal">
             <div className="product-modal-header">
               <div>
-                <p className="eyebrow">WORKNESH CAFE / FINANCE</p>
+                <p className="eyebrow">NOVA CAFE / FINANCE</p>
                 <h2>Add New Expense</h2>
               </div>
 

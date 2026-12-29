@@ -54,7 +54,7 @@ function PaymentModal({ isOpen, onClose, onConfirm, total }) {
       <div className="payment-modal">
         <div className="payment-header">
           <div>
-            <span className="payment-label">WORKNESH CAFE</span>
+            <span className="payment-label">NOVA CAFE</span>
             <h2>Choose Payment</h2>
             <p>Select your preferred payment method.</p>
           </div>

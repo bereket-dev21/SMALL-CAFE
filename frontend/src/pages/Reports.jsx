@@ -128,7 +128,7 @@ function Reports() {
     <section className="page-content reports-page">
       <div className="welcome-row">
         <div>
-          <p className="eyebrow">WORKNESH CAFE / BUSINESS ANALYTICS</p>
+          <p className="eyebrow">NOVA CAFE / BUSINESS ANALYTICS</p>
           <h1>Business Reports <span>✦</span></h1>
           <p className="welcome-subtitle">
             Analyze sales, expenses and café performance.
@@ -333,7 +333,7 @@ function Reports() {
       </section>
 
       <footer className="dashboard-footer">
-        <span>© 2026 WORKNESH CAFE Management System</span>
+        <span>© 2026 NOVA CAFE Management System</span>
         <span>Crafted with care <span className="heart">♥</span></span>
       </footer>
 

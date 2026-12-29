@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 const defaultSettings = {
-  cafeName: "WORKNESH CAFE",
+  cafeName: "NOVA CAFE",
   phone: "",
   email: "",
   address: "",
   currency: "ETB",
   taxRate: 15,
-  receiptMessage: "Thank you for visiting WORKNESH CAFE. Come again!",
+  receiptMessage: "Thank you for visiting NOVA CAFE. Come again!",
 };
 
 function Settings() {
@@ -88,7 +88,7 @@ function Settings() {
     <section className="page-content settings-page">
       <div className="welcome-row">
         <div>
-          <p className="eyebrow">WORKNESH CAFE / CONFIGURATION</p>
+          <p className="eyebrow">NOVA CAFE / CONFIGURATION</p>
           <h1>System Settings <span>✦</span></h1>
           <p className="welcome-subtitle">
             Manage your café information and system preferences.
@@ -282,7 +282,7 @@ function Settings() {
       </form>
 
       <footer className="dashboard-footer">
-        <span>© 2026 WORKNESH CAFE Management System</span>
+        <span>© 2026 NOVA CAFE Management System</span>
         <span>Crafted with care <span className="heart">♥</span></span>
       </footer>
 

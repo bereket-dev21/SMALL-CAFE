@@ -34,10 +34,10 @@ function Dashboard() {
     <section className="page-content">
       <div className="welcome-row">
         <div>
-          <p className="eyebrow">WORKNESH CAFE / OVERVIEW</p>
+          <p className="eyebrow">NOVA CAFE / OVERVIEW</p>
           <h1>Good afternoon, Admin <span>✦</span></h1>
           <p className="welcome-subtitle">
-            Welcome to WORKNESH CAFE. Here's what's happening today.
+            Welcome to NOVA CAFE. Here's what's happening today.
           </p>
         </div>
 
@@ -235,7 +235,7 @@ function Dashboard() {
       </section>
 
       <footer className="dashboard-footer">
-        <span>© 2026 WORKNESH CAFE Management System</span>
+        <span>© 2026 NOVA CAFE Management System</span>
         <span>Crafted with care <span className="heart">♥</span></span>
       </footer>
 

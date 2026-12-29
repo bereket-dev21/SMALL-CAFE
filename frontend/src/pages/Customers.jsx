@@ -144,7 +144,7 @@ function Customers() {
       <section className="page-content customers-page">
         <div className="welcome-row">
           <div>
-            <p className="eyebrow">WORKNESH CAFE / CUSTOMER MANAGEMENT</p>
+            <p className="eyebrow">NOVA CAFE / CUSTOMER MANAGEMENT</p>
             <h1>Customer Management <span>✦</span></h1>
             <p className="welcome-subtitle">
               Manage customer information and track their activity.
@@ -278,7 +278,7 @@ function Customers() {
         </section>
 
         <footer className="dashboard-footer">
-          <span>© 2026 WORKNESH CAFE Management System</span>
+          <span>© 2026 NOVA CAFE Management System</span>
           <span>Crafted with care <span className="heart">♥</span></span>
         </footer>
 
@@ -292,7 +292,7 @@ function Customers() {
           <div className="product-modal">
             <div className="product-modal-header">
               <div>
-                <p className="eyebrow">WORKNESH CAFE / CUSTOMERS</p>
+                <p className="eyebrow">NOVA CAFE / CUSTOMERS</p>
                 <h2>
                   {editingCustomer ? "Edit Customer" : "Add New Customer"}
                 </h2>

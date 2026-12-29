@@ -114,7 +114,7 @@ function Inventory() {
       <section className="page-content">
         <div className="welcome-row">
           <div>
-            <p className="eyebrow">WORKNESH CAFE / STOCK CONTROL</p>
+            <p className="eyebrow">NOVA CAFE / STOCK CONTROL</p>
             <h1>Inventory Management <span>✦</span></h1>
             <p className="welcome-subtitle">
               Track supplies, stock movements and low-stock items.
@@ -304,7 +304,7 @@ function Inventory() {
         </section>
 
         <footer className="dashboard-footer">
-          <span>© 2026 WORKNESH CAFE Management System</span>
+          <span>© 2026 NOVA CAFE Management System</span>
           <span>Crafted with care <span className="heart">♥</span></span>
         </footer>
 
@@ -318,7 +318,7 @@ function Inventory() {
           <div className="product-modal">
             <div className="product-modal-header">
               <div>
-                <p className="eyebrow">WORKNESH CAFE / INVENTORY</p>
+                <p className="eyebrow">NOVA CAFE / INVENTORY</p>
                 <h2>{movementType === "in" ? "Stock In" : "Stock Out"}</h2>
               </div>
 

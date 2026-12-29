@@ -63,7 +63,7 @@ function CustomerReceipt() {
           <div className="receipt-logo">
             <Coffee size={30} />
           </div>
-          <h1>WORKNESH CAFE</h1>
+          <h1>NOVA CAFE</h1>
           <span>FRESH TASTE · GREAT EXPERIENCE</span>
           <p>Thank you for choosing us!</p>
         </div>
@@ -163,7 +163,7 @@ function CustomerReceipt() {
         </div>
 
         <div className="receipt-footer">
-          WORKNESH CAFE · CUSTOMER COPY
+          NOVA CAFE · CUSTOMER COPY
         </div>
       </div>
     </div>

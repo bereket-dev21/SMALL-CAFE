@@ -133,7 +133,7 @@ function AdminLogin() {
       </div>
 
       <p className="login-copyright">
-        © 2026 WORKNESH CAFE. All Rights Reserved.
+        © 2026 NOVA CAFE. All Rights Reserved.
       </p>
     </div>
   );

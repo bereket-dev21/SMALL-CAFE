@@ -139,7 +139,7 @@ function POS() {
       {/* HEADER */}
       <header className="pos-header">
         <div>
-          <p className="eyebrow">WORKNESH CAFE</p>
+          <p className="eyebrow">NOVA CAFE</p>
           <h1>Point of Sale</h1>
           <p className="welcome-subtitle">
             Select products and create a new customer order.
@@ -387,7 +387,7 @@ function POS() {
             >
               <div className="receipt-brand">
                 <Coffee size={32} />
-                <h1>WORKNESH CAFE</h1>
+                <h1>NOVA CAFE</h1>
                 <p>CAFE MANAGEMENT</p>
                 <span>Thank you for visiting us!</span>
               </div>
@@ -473,7 +473,7 @@ function POS() {
               <div className="receipt-footer">
                 <strong>THANK YOU!</strong>
                 <p>We appreciate your visit.</p>
-                <span>WORKNESH CAFE</span>
+                <span>NOVA CAFE</span>
               </div>
             </div>
 

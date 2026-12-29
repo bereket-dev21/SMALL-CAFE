@@ -1,6 +1,5 @@
 
 import {
-  Coffee,
   LayoutDashboard,
   ShoppingCart,
   Package,
@@ -40,12 +39,12 @@ function Sidebar() {
     <aside className="sidebar">
       <div className="brand">
         <div className="brand-icon">
-          <Coffee size={24} />
+          <img src="/favicon.svg" alt="NOVA CAFE Logo" />
         </div>
 
         <div>
           <h2>
-            WORKNESH<span>.</span>
+            NOVA<span>.</span>
           </h2>
           <p>CAFE MANAGEMENT</p>
         </div>
